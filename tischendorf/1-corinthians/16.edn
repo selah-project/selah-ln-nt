@@ -1,0 +1,387 @@
+{:lang :ln,
+ :book :1-corinthians,
+ :chapter 16,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.7",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z",
+  19 "2026-10-10T18:48:31.672440508Z",
+  20 "2026-10-10T18:48:31.672440508Z",
+  21 "2026-10-10T18:48:31.672440508Z",
+  22 "2026-10-10T18:48:31.672440508Z",
+  23 "2026-10-10T18:48:31.672440508Z",
+  24 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Περὶ" "mbala ya"]
+   ["δὲ" "kasi"]
+   ["τῆς" "[art.]"]
+   ["λογίας" "libsomba"]
+   ["τῆς" "[art.]"]
+   ["εἰς" "mpo na"]
+   ["τοὺς" "[art.]"]
+   ["ἁγίους," "batungami"]
+   ["ὥσπερ" "lokola"]
+   ["διέταξα" "napesaki ndingisa"]
+   ["ταῖς" "[art.]"]
+   ["ἐκκλησίαις" "bamiktari"]
+   ["τῆς" "[art.]"]
+   ["Γαλατίας," "Galatia"]
+   ["οὕτως" "bongo"]
+   ["καὶ" "mpe"]
+   ["ὑμεῖς" "bino"]
+   ["ποιήσατε." "bosalá"]],
+  2
+  [["κατὰ" "na mokolo moko ya"]
+   ["μίαν" "moko"]
+   ["σαββάτου" "poso"]
+   ["ἕκαστος" "mokolo na mokolo"]
+   ["ὑμῶν" "na bino"]
+   ["παρ'" "epai na"]
+   ["ἑαυτῷ" "ye moko"]
+   ["τιθέτω" "atyá"]
+   ["θησαυρίζων" "atokaka"]
+   ["ὅ" "oyo"]
+   ["τι" "nyonso"]
+   ["ἂν" "soki"]
+   ["εὐοδῶται," "ezali kolonga"]
+   ["ἵνα" "mpo ete"]
+   ["μὴ" "te"]
+   ["ὅταν" "ntango"]
+   ["ἔλθω" "nakoya"]
+   ["τότε" "wana"]
+   ["λογίαι" "libsomba"]
+   ["γίνωνται." "ezala"]],
+  3
+  [["ὅταν" "ntango"]
+   ["δὲ" "kasi"]
+   ["παραγένωμαι," "nakokufa okoya"]
+   ["οὓς" "bango"]
+   ["ἐὰν" "soki"]
+   ["δοκιμάσητε," "bomeki"]
+   ["δι'" "na"]
+   ["ἐπιστολῶν" "mikanda"]
+   ["τούτους" "bango wana"]
+   ["πέμψω" "nakotinda"]
+   ["ἀπενεγκεῖν" "bakende kobomba"]
+   ["τὴν" "[art.]"]
+   ["χάριν" "lokumu"]
+   ["ὑμῶν" "na bino"]
+   ["εἰς" "mpo na"]
+   ["Ἱερουσαλήμ·" "Yerushalaim"]],
+  4
+  [["ἐὰν" "soki"]
+   ["δὲ" "kasi"]
+   ["ᾖ" "ezali"]
+   ["ἄξιον" "malamu"]
+   ["τοῦ" "[art.]"]
+   ["κἀμὲ" "mpe ngai"]
+   ["πορεύεσθαι," "kokende"]
+   ["σὺν" "elongo na"]
+   ["ἐμοὶ" "ngai"]
+   ["πορεύσονται." "bakokende"]],
+  5
+  [["ἐλεύσομαι" "nakoya"]
+   ["δὲ" "kasi"]
+   ["πρὸς" "epai na"]
+   ["ὑμᾶς" "bino"]
+   ["ὅταν" "ntango"]
+   ["Μακεδονίαν" "nakokota Makedonia"]
+   ["διέλθω·" "nakeni"]
+   ["Μακεδονίαν" "Makedonia"]
+   ["γὰρ" "mpo ete"]
+   ["διέρχομαι," "nakeni"]],
+  6
+  [["πρὸς" "epai na"]
+   ["ὑμᾶς" "bino"]
+   ["δὲ" "kasi"]
+   ["τυχὸν" "soki esengeli"]
+   ["παραμενῶ" "nakoctr na bino"]
+   ["ἢ" "to"]
+   ["καὶ" "mpe"]
+   ["παραχειμάσω," "nakoswama na mbula ya mbula"]
+   ["ἵνα" "mpo ete"]
+   ["ὑμεῖς" "bino"]
+   ["με" "ngai"]
+   ["προπέμψητε" "bokatola ngai libanda"]
+   ["οὗ" "esika"]
+   ["ἐὰν" "soki"]
+   ["πορεύωμαι." "nakeni"]],
+  7
+  [["οὐ" "te"]
+   ["θέλω" "nasalaka mabe te"]
+   ["γὰρ" "mpo ete"]
+   ["ὑμᾶς" "bino"]
+   ["ἄρτι" "sikoyo"]
+   ["ἐν" "na"]
+   ["παρόδῳ" "nzela ya koleka"]
+   ["ἰδεῖν," "komona"]
+   ["ἐλπίζω" "nazali kolikia"]
+   ["γὰρ" "mpo ete"]
+   ["χρόνον" "ntango"]
+   ["τινὰ" "moko"]
+   ["ἐπιμεῖναι" "kotikala"]
+   ["πρὸς" "epai na"]
+   ["ὑμᾶς," "bino"]
+   ["ἐὰν" "soki"]
+   ["ὁ" "[art.]"]
+   ["κύριος" "Nkolo"]
+   ["ἐπιτρέψῃ." "alakis"]],
+  8
+  [["ἐπιμενῶ" "nakotikala"]
+   ["δὲ" "kasi"]
+   ["ἐν" "na"]
+   ["Ἐφέσῳ" "Efezo"]
+   ["ἕως" "tee na"]
+   ["τῆς" "[art.]"]
+   ["πεντηκοστῆς·" "Pentekote"]],
+  9
+  [["θύρα" "zela"]
+   ["γάρ" "mpo ete"]
+   ["μοι" "ngai"]
+   ["ἀνέῳγεν" "efungwamaki"]
+   ["μεγάλη" "monene"]
+   ["καὶ" "mpe"]
+   ["ἐνεργής," "ezali kosala makasi"]
+   ["καὶ" "mpe"]
+   ["ἀντικείμενοι" "bazuami na nsana"]
+   ["πολλοί." "bingi"]],
+  10
+  [["Ἐὰν" "soki"]
+   ["δὲ" "kasi"]
+   ["ἔλθῃ" "ayei"]
+   ["Τιμόθεος," "Timotheo"]
+   ["βλέπετε" "talá"]
+   ["ἵνα" "mpo ete"]
+   ["ἀφόβως" "nzala boboto te"]
+   ["γένηται" "asalama"]
+   ["πρὸς" "epai na"]
+   ["ὑμᾶς," "bino"]
+   ["τὸ" "[art.]"]
+   ["γὰρ" "mpo ete"]
+   ["ἔργον" "mosala"]
+   ["κυρίου" "ya Nkolo"]
+   ["ἐργάζεται" "asalaka"]
+   ["ὡς" "lokola"]
+   ["κἀγώ·" "mpe ngai"]],
+  11
+  [["μή" "kasi te"]
+   ["τις" "moto nyonso"]
+   ["οὖν" "yango wana"]
+   ["αὐτὸν" "ye"]
+   ["ἐξουθενήσῃ." "akemesa ye te"]
+   ["προπέμψατε" "botindeli ye liboso"]
+   ["δὲ" "mpe"]
+   ["αὐτὸν" "ye"]
+   ["ἐν" "na"]
+   ["εἰρήνῃ," "kimya"]
+   ["ἵνα" "mpo ete"]
+   ["ἔλθῃ" "aya"]
+   ["πρός" "epai ya"]
+   ["με," "ngai"]
+   ["ἐκδέχομαι" "nazali kozela"]
+   ["γὰρ" "mpo te"]
+   ["αὐτὸν" "ye"]
+   ["μετὰ" "elongo na"]
+   ["τῶν" "[art.]"]
+   ["ἀδελφῶν." "ya bandeko"]],
+  12
+  [["Περὶ" "mpe na likambo ya"]
+   ["δὲ" "kasi"]
+   ["Ἀπολλὼ" "Apolo"]
+   ["τοῦ" "[art.]"]
+   ["ἀδελφοῦ," "ndeko"]
+   ["πολλὰ" "mingi"]
+   ["παρεκάλεσα" "nasengaki ye"]
+   ["αὐτὸν" "ye"]
+   ["ἵνα" "mpo ete"]
+   ["ἔλθῃ" "aya"]
+   ["πρὸς" "epai ya"]
+   ["ὑμᾶς" "bino"]
+   ["μετὰ" "elongo na"]
+   ["τῶν" "[art.]"]
+   ["ἀδελφῶν·" "bandeko"]
+   ["καὶ" "mpe"]
+   ["πάντως" "atako"]
+   ["οὐκ" "te"]
+   ["ἦν" "azalaki"]
+   ["θέλημα" "mokano"]
+   ["ἵνα" "ete"]
+   ["νῦν" "sikoyo"]
+   ["ἔλθῃ," "aya"]
+   ["ἐλεύσεται" "akoya"]
+   ["δὲ" "kasi"]
+   ["ὅταν" "tango"]
+   ["εὐκαιρήσῃ." "ekoki malamu"]],
+  13
+  [["Γρηγορεῖτε," "bokolanda soki"]
+   ["στήκετε" "botikala malamu"]
+   ["ἐν" "na"]
+   ["τῇ" "[art.]"]
+   ["πίστει," "bondimi"]
+   ["ἀνδρίζεσθε," "bokoka bokoloba lokola mibali"]
+   ["κραταιοῦσθε·" "bokangama"]],
+  14
+  [["πάντα" "biloko nyonso"]
+   ["ὑμῶν" "ya bino"]
+   ["ἐν" "na"]
+   ["ἀγάπῃ" "bolingo"]
+   ["γινέσθω." "ezala"]],
+  15
+  [["Παρακαλῶ" "Nasengi bino"]
+   ["δὲ" "kasi"]
+   ["ὑμᾶς," "bino"]
+   ["ἀδελφοί·" "bandeko"]
+   ["οἴδατε" "boyebi"]
+   ["τὴν" "[art.]"]
+   ["οἰκίαν" "ndako"]
+   ["Στεφανᾶ," "ya Stefana"]
+   ["ὅτι" "ete"]
+   ["ἔστιν" "ezali"]
+   ["ἀπαρχὴ" "mbwa ya ebandeli"]
+   ["τῆς" "[art.]"]
+   ["Ἀχαϊας" "ya Akaya"]
+   ["καὶ" "mpe"]
+   ["εἰς" "mpo na"]
+   ["διακονίαν" "mosala ya kosalela"]
+   ["τοῖς" "[art.]"]
+   ["ἁγίοις" "batungamatami"]
+   ["ἔταξαν" "bapamaki"]
+   ["ἑαυτούς·" "bomoi na bango moko"]],
+  16
+  [["ἵνα" "mpo ete"]
+   ["καὶ" "mpe"]
+   ["ὑμεῖς" "bino"]
+   ["ὑποτάσσησθε" "botosaka"]
+   ["τοῖς" "[art.]"]
+   ["τοιούτοις" "bato ya ndenge wana"]
+   ["καὶ" "mpe"]
+   ["παντὶ" "moto nyonso"]
+   ["τῷ" "[art.]"]
+   ["συνεργοῦντι" "mosangani ya mosala"]
+   ["καὶ" "mpe"]
+   ["κοπιῶντι." "mobeti makasi na mosala"]],
+  17
+  [["χαίρω" "Nazali se esengo"]
+   ["δὲ" "kasi"]
+   ["ἐπὶ" "na"]
+   ["τῇ" "[art.]"]
+   ["παρουσίᾳ" "boyei"]
+   ["Στεφανᾶ" "ya Stefana"]
+   ["καὶ" "mpe"]
+   ["Φορτουνάτου" "ya Fortunato"]
+   ["καὶ" "mpe"]
+   ["Ἀχαϊκοῦ," "ya Akaiko"]
+   ["ὅτι" "mpo te"]
+   ["τὸ" "[art.]"]
+   ["ὑμέτερον" "ya bino"]
+   ["ὑστέρημα" "manque"]
+   ["οὗτοι" "bato oyo"]
+   ["ἀνεπλήρωσαν," "basalisaki bondimi"]],
+  18
+  [["ἀνέπαυσαν" "Basalisaki"]
+   ["γὰρ" "mpo te"]
+   ["τὸ" "[art.]"]
+   ["ἐμὸν" "ya ngai"]
+   ["πνεῦμα" "molimo"]
+   ["καὶ" "mpe"]
+   ["τὸ" "[art.]"]
+   ["ὑμῶν." "ya bino"]
+   ["ἐπιγινώσκετε" "boyebanisi"]
+   ["οὖν" "yango wana"]
+   ["τοὺς" "[art.]"]
+   ["τοιούτους." "bato ya ndenge wana"]],
+  19
+  [["Ἀσπάζονται" "Basalaka bilei na bino botondo"]
+   ["ὑμᾶς" "bino"]
+   ["αἱ" "[art.]"]
+   ["ἐκκλησίαι" "mabundu"]
+   ["τῆς" "[art.]"]
+   ["Ἀσίας." "ya Asiya"]
+   ["ἀσπάζεται" "asalaka bino botondo"]
+   ["ὑμᾶς" "bino"]
+   ["ἐν" "na"]
+   ["κυρίῳ" "Nkolo"]
+   ["πολλὰ" "mingi"]
+   ["Ἀκύλας" "Akila"]
+   ["καὶ" "mpe"]
+   ["Πρίσκα" "Priska"]
+   ["σὺν" "elongo na"]
+   ["τῇ" "[art.]"]
+   ["κατ'" "na ndako ya"]
+   ["οἶκον" "ndako"]
+   ["αὐτῶν" "ya bango"]
+   ["ἐκκλησίᾳ." "ekambani na mbundu"]],
+  20
+  [["ἀσπάζονται" "Basalaka bino botondo"]
+   ["ὑμᾶς" "bino"]
+   ["οἱ" "[art.]"]
+   ["ἀδελφοὶ" "bandeko"]
+   ["πάντες." "nyonso"]
+   ["ἀσπάσασθε" "bosala bino na bino botondo"]
+   ["ἀλλήλους" "bokani bane na bane"]
+   ["ἐν" "na"]
+   ["φιλήματι" "mona"]
+   ["ἁγίῳ." "motungamatami"]],
+  21
+  [["Ὁ" "[art.]"]
+   ["ἀσπασμὸς" "ebongisi"]
+   ["τῇ" "[art.]"]
+   ["ἐμῇ" "na ngai"]
+   ["χειρὶ" "maboko"]
+   ["Παύλου." "ya Paulo"]],
+  22
+  [["εἴ" "soki"]
+   ["τις" "moto moko"]
+   ["οὐ" "te"]
+   ["φιλεῖ" "alingaka"]
+   ["τὸν" "[art.]"]
+   ["κύριον," "Nkolo"]
+   ["ἤτω" "atokala"]
+   ["ἀνάθεμα." "anathema"]
+   ["μαρὰν" "Nkolo"]
+   ["ἀθά." "aye"]],
+  23
+  [["ἡ" "[art.]"]
+   ["χάρις" "ngolu"]
+   ["τοῦ" "[art.]"]
+   ["κυρίου" "ya Nkolo"]
+   ["Ἰησοῦ" "Yesu"]
+   ["μεθ'" "elongo na"]
+   ["ὑμῶν." "bino"]],
+  24
+  [["ἡ" "[art.]"]
+   ["ἀγάπη" "bolingo"]
+   ["μου" "na ngai"]
+   ["μετὰ" "elongo na"]
+   ["πάντων" "bato banso"]
+   ["ὑμῶν" "bino"]
+   ["ἐν" "na"]
+   ["Χριστῷ" "Klisto"]
+   ["Ἰησοῦ." "Yesu"]]}}

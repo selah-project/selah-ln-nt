@@ -1,0 +1,358 @@
+{:lang :ln,
+ :book :1-peter,
+ :chapter 4,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.7",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "605161da0802634b9f586478d7f54a1ad219d79f2cfdf5aea6e84d6df8b2864a"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z",
+  19 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Χριστοῦ" "Klisto"]
+   ["οὖν" "yango wana"]
+   ["παθόντος" "asanganaki mpasi"]
+   ["σαρκὶ" "na nyama"]
+   ["καὶ" "mpe"]
+   ["ὑμεῖς" "bino"]
+   ["τὴν" "[art.]"]
+   ["αὐτὴν" "yango moko"]
+   ["ἔννοιαν" "makanisi malamu"]
+   ["ὁπλίσασθε," "bokene na"]
+   ["ὅτι" "ete"]
+   ["ὁ" "[art.]"]
+   ["παθὼν" "ayokolaki mpasi"]
+   ["σαρκὶ" "na nyama"]
+   ["πέπαυται" "esilaki"]
+   ["ἁμαρτίας," "mabe"]],
+  2
+  [["εἰς" "na"]
+   ["τὸ" "[art.]"]
+   ["μηκέτι" "lisusu te"]
+   ["ἀνθρώπων" "ya bato"]
+   ["ἐπιθυμίαις" "mposa"]
+   ["ἀλλὰ" "kasi"]
+   ["θελήματι" "mokano"]
+   ["θεοῦ" "ya Nzambe"]
+   ["τὸν" "[art.]"]
+   ["ἐπίλοιπον" "oyo etikali"]
+   ["ἐν" "na"]
+   ["σαρκὶ" "nyama"]
+   ["βιῶσαι" "kovanda bomoi"]
+   ["χρόνον." "ntango"]],
+  3
+  [["ἀρκετὸς" "elekaki"]
+   ["γὰρ" "mpo"]
+   ["ὁ" "[art.]"]
+   ["παρεληλυθὼς" "oyo elekaki"]
+   ["χρόνος" "ntango"]
+   ["τὸ" "[art.]"]
+   ["βούλημα" "mokano"]
+   ["τῶν" "ya"]
+   ["ἐθνῶν" "bikolo"]
+   ["κατειργάσθαι," "kosala"]
+   ["πεπορευμένους" "kokende"]
+   ["ἐν" "na"]
+   ["ἀσελγείαις," "bonyokolisi"]
+   ["ἐπιθυμίαις," "ya mposa"]
+   ["οἰνοφλυγίαις," "komeli masanga mingi"]
+   ["κώμοις," "bokabwani"]
+   ["πότοις," "komeli elongo"]
+   ["καὶ" "mpe"]
+   ["ἀθεμίτοις" "mabe"]
+   ["εἰδωλολατρίαις." "bosambela bikeko"]],
+  4
+  [["ἐν" "na"]
+   ["ᾧ" "oyo"]
+   ["ξενίζονται" "bakemaka"]
+   ["μὴ" "te"]
+   ["συντρεχόντων" "kokwenda elongo"]
+   ["ὑμῶν" "ya bino"]
+   ["εἰς" "na"]
+   ["τὴν" "[art.]"]
+   ["αὐτὴν" "yango moko"]
+   ["τῆς" "[art.]"]
+   ["ἀσωτίας" "bolukuluku"]
+   ["ἀνάχυσιν," "bonyokolo"]
+   ["βλασφημοῦντες·" "bazali koloba mabe"]],
+  5
+  [["οἳ" "baye"]
+   ["ἀποδώσουσιν" "bako pesa"]
+   ["λόγον" "lisolo"]
+   ["τῷ" "[art.]"]
+   ["ἑτοίμως" "elongoni"]
+   ["ἔχοντι" "azali na"]
+   ["κρῖναι" "kosamba"]
+   ["ζῶντας" "baye bazali na bomoi"]
+   ["καὶ" "mpe"]
+   ["νεκρούς." "bakufa"]],
+  6
+  [["εἰς" "mpo na"]
+   ["τοῦτο" "oyo"]
+   ["γὰρ" "mpo"]
+   ["καὶ" "mpe"]
+   ["νεκροῖς" "bakufaki"]
+   ["εὐηγγελίσθη" "basakolaki nsango elamu"]
+   ["ἵνα" "ete"]
+   ["κριθῶσι" "basambama"]
+   ["μὲν" "ya solo"]
+   ["κατὰ" "na ndenge"]
+   ["ἀνθρώπους" "ya bato"]
+   ["σαρκὶ" "na nyama"]
+   ["ζῶσι" "bazali na bomoi"]
+   ["δὲ" "kasi"]
+   ["κατὰ" "na ndenge"]
+   ["θεὸν" "ya Nzambe"]
+   ["πνεύματι." "na Molimo"]],
+  7
+  [["Πάντων" "banso"]
+   ["δὲ" "kasi"]
+   ["τὸ" "[art.]"]
+   ["τέλος" "nsuka"]
+   ["ἤγγικεν." "eyaki pene"]
+   ["σωφρονήσατε" "bokanga makanisi"]
+   ["οὖν" "yango wana"]
+   ["καὶ" "mpe"]
+   ["νήψατε" "boka"]
+   ["εἰς" "mpo na"]
+   ["προσευχάς·" "misambo"]],
+  8
+  [["πρὸ" "liboso ya"]
+   ["πάντων" "nyonso"]
+   ["τὴν" "[art.]"]
+   ["εἰς" "mpo na"]
+   ["ἑαυτοὺς" "bino moko"]
+   ["ἀγάπην" "bolingo"]
+   ["ἐκτενῆ" "ya makasi"]
+   ["ἔχοντες," "bozali na"]
+   ["ὅτι" "mpo ete"]
+   ["ἀγάπη" "bolingo"]
+   ["καλύπτει" "ebombaka"]
+   ["πλῆθος" "motango"]
+   ["ἁμαρτιῶν·" "ya mabe"]],
+  9
+  [["φιλόξενοι" "bokaboli bapaya"]
+   ["εἰς" "mpo na"]
+   ["ἀλλήλους" "bino na bino"]
+   ["ἄνευ" "kozanga"]
+   ["γογγυσμοῦ·" "bokanisi mabe"]],
+  10
+  [["ἕκαστος" "moko na moko"]
+   ["καθὼς" "ndenge"]
+   ["ἔλαβεν" "azwaki"]
+   ["χάρισμα," "likabo"]
+   ["εἰς" "mpo na"]
+   ["ἑαυτοὺς" "bino moko"]
+   ["αὐτὸ" "yango"]
+   ["διακονοῦντες" "bosaleli"]
+   ["ὡς" "lokola"]
+   ["καλοὶ" "malamu"]
+   ["οἰκονόμοι" "bakambi ya ndako"]
+   ["ποικίλης" "ya ndenge ndenge"]
+   ["χάριτος" "ya ngolu"]
+   ["θεοῦ." "ya Nzambe"]],
+  11
+  [["εἴ" "soki"]
+   ["τις" "moto moko"]
+   ["λαλεῖ," "alobaka"]
+   ["ὡς" "lokola"]
+   ["λόγια" "maloba"]
+   ["θεοῦ·" "ya Nzambe"]
+   ["εἴ" "soki"]
+   ["τις" "moto moko"]
+   ["διακονεῖ," "asalaka lolenge ya mosalari"]
+   ["ὡς" "lokola"]
+   ["ἐξ" "uta na"]
+   ["ἰσχύος" "makasi"]
+   ["ἧς" "oyo"]
+   ["χορηγεῖ" "apesaka"]
+   ["ὁ" "[art.]"]
+   ["θεός·" "Nzambe"]
+   ["ἵνα" "mpo ete"]
+   ["ἐν" "na"]
+   ["πᾶσιν" "na banso"]
+   ["δοξάζηται" "etalomboleme"]
+   ["ὁ" "[art.]"]
+   ["θεὸς" "Nzambe"]
+   ["διὰ" "na nzela ya"]
+   ["Ἰησοῦ" "Yesu"]
+   ["Χριστοῦ," "Klisto"]
+   ["ᾧ" "oyo"]
+   ["ἐστιν" "azali"]
+   ["ἡ" "[art.]"]
+   ["δόξα" "lokumu"]
+   ["καὶ" "mpe"]
+   ["τὸ" "[art.]"]
+   ["κράτος" "nguya"]
+   ["εἰς" "kino na"]
+   ["τοὺς" "[art.]"]
+   ["αἰῶνας" "mikolo ya seko"]
+   ["τῶν" "[art.]"]
+   ["αἰώνων·" "ya seko"]
+   ["ἀμήν." "amen"]],
+  12
+  [["Ἀγαπητοί," "balingami"]
+   ["μὴ" "te"]
+   ["ξενίζεσθε" "bokamwaka"]
+   ["τῇ" "[art.]"]
+   ["ἐν" "na"]
+   ["ὑμῖν" "bino"]
+   ["πυρώσει" "moto ya momekano"]
+   ["πρὸς" "mpo na"]
+   ["πειρασμὸν" "momekano"]
+   ["ὑμῖν" "bino"]
+   ["γινομένῃ" "ezali kosalema"]
+   ["ὡς" "lokola"]
+   ["ξένου" "etike"]
+   ["ὑμῖν" "bino"]
+   ["συμβαίνοντος," "ezali kosalama"]],
+  13
+  [["ἀλλὰ" "kasi"]
+   ["καθὸ" "na ndenge oyo"]
+   ["κοινωνεῖτε" "bozali kosangana"]
+   ["τοῖς" "[art.]"]
+   ["τοῦ" "[art.]"]
+   ["Χριστοῦ" "Klisto"]
+   ["παθήμασιν" "mampasi"]
+   ["χαίρετε," "bosekola"]
+   ["ἵνα" "mpo ete"]
+   ["καὶ" "mpe"]
+   ["ἐν" "na"]
+   ["τῇ" "[art.]"]
+   ["ἀποκαλύψει" "ebimisi"]
+   ["τῆς" "[art.]"]
+   ["δόξης" "lokumu"]
+   ["αὐτοῦ" "ya ye"]
+   ["χαρῆτε" "bozwa esengo"]
+   ["ἀγαλλιώμενοι." "bokwea esengo"]],
+  14
+  [["εἰ" "soki"]
+   ["ὀνειδίζεσθε" "bozali konyokwama"]
+   ["ἐν" "na"]
+   ["ὀνόματι" "nkombo"]
+   ["Χριστοῦ," "ya Klisto"]
+   ["μακάριοι," "bozali na bolamu"]
+   ["ὅτι" "ete"]
+   ["τὸ" "[art.]"]
+   ["τῆς" "[art.]"]
+   ["δόξης" "lokumu"]
+   ["καὶ" "mpe"]
+   ["τὸ" "[art.]"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ" "ya Nzambe"]
+   ["πνεῦμα" "Molimo"]
+   ["ἐφ'" "na"]
+   ["ὑμᾶς" "bino"]
+   ["ἀναπαύεται." "ezali kopepe"]],
+  15
+  [["μὴ" "te"]
+   ["γάρ" "mpo"]
+   ["τις" "moto moko"]
+   ["ὑμῶν" "ya bino"]
+   ["πασχέτω" "ayoka mpasi"]
+   ["ὡς" "lokola"]
+   ["φονεὺς" "mobomi"]
+   ["ἢ" "to"]
+   ["κλέπτης" "moyibi"]
+   ["ἢ" "to"]
+   ["κακοποιὸς" "mosalaki mabe"]
+   ["ἢ" "to"]
+   ["ὡς" "lokola"]
+   ["ἀλλοτριεπίσκοπος·" "mokengeli makambo ya bankokoso ya banso"]],
+  16
+  [["εἰ" "soki"]
+   ["δὲ" "kasi"]
+   ["ὡς" "lokola"]
+   ["Χριστιανός," "mokristo"]
+   ["μὴ" "te"]
+   ["αἰσχυνέσθω," "atie soni"]
+   ["δοξαζέτω" "alombole"]
+   ["δὲ" "kasi"]
+   ["τὸν" "[art.]"]
+   ["θεὸν" "Nzambe"]
+   ["ἐν" "na"]
+   ["τῷ" "[art.]"]
+   ["ὀνόματι" "nkombo"]
+   ["τούτῳ." "oyo"]],
+  17
+  [["ὅτι" "ete"]
+   ["καιρὸς" "ntango"]
+   ["τοῦ" "[art.]"]
+   ["ἄρξασθαι" "ya kobanda"]
+   ["τὸ" "[art.]"]
+   ["κρίμα" "bokati"]
+   ["ἀπὸ" "uta na"]
+   ["τοῦ" "[art.]"]
+   ["οἴκου" "ndako"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ·" "ya Nzambe"]
+   ["εἰ" "soki"]
+   ["δὲ" "kasi"]
+   ["πρῶτον" "liboso"]
+   ["ἀφ'" "uta na"]
+   ["ἡμῶν," "biso"]
+   ["τί" "nini"]
+   ["τὸ" "[art.]"]
+   ["τέλος" "nsuka"]
+   ["τῶν" "[art.]"]
+   ["ἀπειθούντων" "baoyo batoyi te"]
+   ["τῷ" "[art.]"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ" "ya Nzambe"]
+   ["εὐαγγελίῳ;" "na nsango malamu"]],
+  18
+  [["καὶ" "mpe"]
+   ["εἰ" "soki"]
+   ["ὁ" "[art.]"]
+   ["δίκαιος" "molobela"]
+   ["μόλις" "na mpasi"]
+   ["σῴζεται," "abolamaka"]
+   ["ὁ" "[art.]"]
+   ["ἀσεβὴς" "mokosi"]
+   ["καὶ" "mpe"]
+   ["ἁμαρτωλὸς" "mosumuki"]
+   ["ποῦ" "wapi"]
+   ["φανεῖται;" "akomonana"]],
+  19
+  [["ὥστε" "sikoyo"]
+   ["καὶ" "mpe"]
+   ["οἱ" "[art.]"]
+   ["πάσχοντες" "bakutanaki na mpasi"]
+   ["κατὰ" "soki"]
+   ["τὸ" "[art.]"]
+   ["θέλημα" "mosolo"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ" "Nzambe"]
+   ["πιστῷ" "ya bondimi"]
+   ["κτίστῃ" "mokeli"]
+   ["παρατιθέσθωσαν" "batyaka"]
+   ["τὰς" "[art.]"]
+   ["ψυχὰς" "milimo"]
+   ["αὐτῶν" "na bango"]
+   ["ἐν" "na"]
+   ["ἀγαθοποιΐᾳ." "kosala malamu"]]}}
